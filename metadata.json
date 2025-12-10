@@ -1,0 +1,7 @@
+{
+  "name": "AWA Professional Studio",
+  "description": "A professional-grade, browser-based Text-to-Speech studio featuring advanced voice controls, real-time visualization, and multi-language support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
